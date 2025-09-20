@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CCE-construccionesconestilo</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">
+      <div class="logo-circle">
+        <img src="img/logopric.png" alt="Logo CCE" class="logo-img">
+      </div>
+      <span class="logo-text">CCE Construcciones Con Estilo</span>
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()">&#9776;</button>
+    <ul id="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#">Obras</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li class="login-item" id="auth-button">
+        <button class="login-btn">
+          <a href="Login/login.html"><span class="icon"></span>Iniciar Sesion </a>
+        </button>
+      </li>
+    </ul>
+  </nav>
+<div class="Inicio" id="inicio">
+  <!-- CARRUSEL -->
+  <div class="carousel">
+    <img src="img/foto1.jpg" class="active" alt="Imagen 1">
+    <img src="img/foto2.jpg" alt="Imagen 2">
+    <img src="img/foto3.jpg" alt="Imagen 3">
+    
+    <div class="buttons">
+      <button onclick="prev()">&#10094;</button>
+      <button onclick="next()">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- GRID DE CUADRADOS -->
+  <section class="grid-section">
+    <div class="grid-container">
+      <div class="grid-item"><img src="img/foto1.jpg" alt="Cuadro 1"></div>
+      <div class="grid-item"><img src="img/foto2.jpg" alt="Cuadro 2"></div>
+      <div class="grid-item"><img src="img/foto3.jpg" alt="Cuadro 3"></div>
+      <div class="grid-item"><img src="img/foto1.jpg" alt="Cuadro 4"></div>
+      <div class="grid-item"><img src="img/foto2.jpg" alt="Cuadro 5"></div>
+      <div class="grid-item"><img src="img/foto3.jpg" alt="Cuadro 6"></div>
+      <div class="grid-item"><img src="img/foto1.jpg" alt="Cuadro 7"></div>
+      <div class="grid-item"><img src="img/foto2.jpg" alt="Cuadro 8"></div>
+      <div class="grid-item"><img src="img/foto3.jpg" alt="Cuadro 9"></div>
+      <div class="grid-item"><img src="img/foto1.jpg" alt="Cuadro 10"></div>
+      <div class="grid-item"><img src="img/foto2.jpg" alt="Cuadro 11"></div>
+      <div class="grid-item"><img src="img/foto3.jpg" alt="Cuadro 12"></div>
+    </div>
+  </section>
+</div>
+  <!-- 📩 SECCIÓN DE CONTACTO -->
+<section class="contact-section" id="contacto">
+  <div class="contact-container">
+    <!-- IZQUIERDA: Info de contacto -->
+    <div class="contact-info">
+      <h2>Conversemos</h2>
+      <p>¿Necesitás un presupuesto o información adicional de nuestros servicios? 
+         Estamos listos para ayudarte. Completá el formulario y un especialista 
+         se comunicará a la brevedad.</p>
+
+      <div class="info-item">
+        <i class="fas fa-phone-alt"></i>
+        <span>+54 911 2501 4217</span>
+      </div>
+
+      <div class="info-item">
+        <i class="fas fa-envelope"></i>
+        <span>info@canariconstrucciones.com</span>
+      </div>
+
+      <div class="info-item">
+        <i class="fab fa-instagram"></i>
+        <span>canari.construcciones</span>
+      </div>
+
+      <div class="info-item">
+        <i class="fab fa-linkedin"></i>
+        <span>Canari Construcciones</span>
+      </div>
+
+      <div class="info-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Av. Castex 3489 1° OF 112, Amaneceres Office, Canning, Buenos Aires</span>
+      </div>
+    </div>
+
+    <!-- DERECHA: Formulario -->
+    <form name="contacto" method="POST" data-netlify="true">
+  <input type="hidden" name="form-name" value="contacto">
+  
+  <input type="text" name="nombre" placeholder="Nombre completo *" required>
+  <input type="email" name="email" placeholder="Correo *" required>
+  <textarea name="mensaje" placeholder="Mensaje *" required></textarea>
+  
+  <button type="submit">Enviar</button>
+</form>
+
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Mi Página Básica - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Botón de WhatsApp -->
+  <a href="https://wa.me/5491169263432" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/script1.js"></script>
+  <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
